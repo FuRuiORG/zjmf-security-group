@@ -1,5 +1,8 @@
 # zjmf-security-group
 
+>[!WARNING]
+>会出现各种未知的问题，建议不要使用！
+
 为魔方财务(ZJMF)`zjmf_api`代理类型产品的详情页注入安全组Tab，不修改核心代码。
 
 通过`template_after_servicedetailSuspended`钩子输出JS，插入Tab与内容区；请求经`/provision/custom/content`转发到上游DCIM Cloud，复用其安全组增删改查接口。
